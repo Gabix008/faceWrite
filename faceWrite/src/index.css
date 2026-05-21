@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Syne:wght@400;500;600;700;800&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Syne', sans-serif;
+  background: #f5f4f0 !important;
+  color: #e8e8f0;
+  overflow: hidden;
+}
+@keyframes scanLine {
+  0% { top: 0% }
+  100% { top: 100% }
+}
